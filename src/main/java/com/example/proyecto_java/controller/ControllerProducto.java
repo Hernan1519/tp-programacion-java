@@ -36,7 +36,7 @@ public class ControllerProducto {
         return this.service.updateNombre(id,updnombre);
     }
     @DeleteMapping("/delete/{id}")
-    public Product deleteProduct(@PathVariable long id){
+    public Product deleteProduct(@PathVariable Long id){
         return this.service.deleteProducto(id);
     }
 
