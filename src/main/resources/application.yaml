@@ -1,0 +1,27 @@
+spring:
+  datasource:
+    # 1. Dirección de la base de datos (Cambiá 'mi_proyecto_java' por el tuyo)
+    url: jdbc:mysql://localhost:3306/java_proyecto?useSSL=false&serverTimezone=UTC
+    # 2. Tu usuario de MySQL (por defecto es root)
+    username: root
+    # 3. La contraseña que elegiste al instalar MySQL
+    password: 1234
+    # 4. El "conector" que permite que Java hable con MySQL
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      # 5. Estrategia de creación de tablas
+      ddl-auto: create
+      defer-datasource-initialization: true
+    # 6. Muestra en la consola de IntelliJ qué está haciendo SQL
+    show-sql: true
+    properties:
+      hibernate:
+        # 7. Optimiza las consultas para el lenguaje de MySQL
+        dialect: org.hibernate.dialect.MySQL8Dialect
+
+  # Opcional: Para que los JSON en Postman se vean ordenados
+  jackson:
+    serialization:
+      indent_output: true

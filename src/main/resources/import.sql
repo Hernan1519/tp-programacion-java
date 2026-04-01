@@ -1,0 +1,10 @@
+INSERT INTO product (nombre, descripcion, precio, stock) VALUES ('Smartphone Pro 14', 'Teléfono alta gama 128GB', 950000.0, 15);
+INSERT INTO product (nombre, descripcion, precio, stock) VALUES ('Notebook Gamer X', 'Procesador i7 16GB RAM', 1250000.0, 5);
+INSERT INTO product (nombre, descripcion, precio, stock) VALUES ('Auriculares Bluetooth', 'Cancelación de ruido activa', 45000.0, 30);
+INSERT INTO product (nombre, descripcion, precio, stock) VALUES ('Monitor 27 Curvo', 'Resolución 2K 144Hz', 280000.0, 10);
+INSERT INTO product (nombre, descripcion, precio, stock) VALUES ('Teclado Mecánico', 'Switches Red RGB', 55000.0, 20);
+INSERT INTO product (nombre, descripcion, precio, stock) VALUES ('Mouse Óptico Inalámbrico', 'Sensor 16000 DPI', 32000.0, 25);
+INSERT INTO product (nombre, descripcion, precio, stock) VALUES ('Cafetera Express', 'Presión 15 bares automática', 115000.0, 8);
+INSERT INTO product (nombre, descripcion, precio, stock) VALUES ('Licuadora de Vaso', 'Potencia 800W picahielo', 48000.0, 12);
+INSERT INTO product (nombre, descripcion, precio, stock) VALUES ('Parlante Inteligente', 'Asistente de voz integrado', 60000.0, 18);
+INSERT INTO product (nombre, descripcion, precio, stock) VALUES ('Cargador Carga Rápida', 'USB-C 20W original', 12000.0, 50);
